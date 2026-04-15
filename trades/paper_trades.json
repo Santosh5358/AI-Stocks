@@ -1,0 +1,161 @@
+{
+  "capital": 100000.0,
+  "cash": 45639.06000000002,
+  "positions": {
+    "VEDL.NS": {
+      "shares": 14,
+      "avg_price": 689.8,
+      "date": "2026-03-17 05:44",
+      "cost": 9657.2,
+      "buy_fees": 26.01,
+      "peak_price": 752.55,
+      "daily_atr_pct": 3.8691,
+      "dynamic_trail_pct": 9.67,
+      "dynamic_tp_pct": 11.61
+    },
+    "HINDALCO.NS": {
+      "shares": 9,
+      "avg_price": 931.95,
+      "date": "2026-03-17 05:44",
+      "cost": 8387.55,
+      "buy_fees": 25.7,
+      "peak_price": 978.25,
+      "daily_atr_pct": 3.5439,
+      "dynamic_trail_pct": 8.86,
+      "dynamic_tp_pct": 10.63
+    },
+    "TATASTEEL.NS": {
+      "shares": 42,
+      "avg_price": 191.87,
+      "date": "2026-03-17 05:44",
+      "cost": 8058.54,
+      "buy_fees": 25.61,
+      "peak_price": 206.39,
+      "daily_atr_pct": 3.7916,
+      "dynamic_trail_pct": 9.48,
+      "dynamic_tp_pct": 11.37
+    },
+    "NAVINFLUOR.NS": {
+      "shares": 1,
+      "avg_price": 6278.0,
+      "date": "2026-03-17 05:44",
+      "cost": 6278.0,
+      "buy_fees": 25.17,
+      "peak_price": 6407.0,
+      "daily_atr_pct": 4.1314,
+      "dynamic_trail_pct": 10.33,
+      "dynamic_tp_pct": 12.39
+    },
+    "SONACOMS.NS": {
+      "shares": 13,
+      "avg_price": 495.75,
+      "date": "2026-03-17 05:44",
+      "cost": 6444.75,
+      "buy_fees": 25.21,
+      "peak_price": 569.3,
+      "daily_atr_pct": 3.5664,
+      "dynamic_trail_pct": 8.92,
+      "dynamic_tp_pct": 10.7
+    },
+    "HINDCOPPER.NS": {
+      "shares": 12,
+      "avg_price": 476.5,
+      "date": "2026-03-17 05:44",
+      "cost": 5718.0,
+      "buy_fees": 25.03,
+      "peak_price": 527.05,
+      "daily_atr_pct": 4.9187,
+      "dynamic_trail_pct": 12.3,
+      "dynamic_tp_pct": 14.76
+    },
+    "JSWSTEEL.NS": {
+      "shares": 4,
+      "avg_price": 1155.8,
+      "date": "2026-03-17 05:44",
+      "cost": 4623.2,
+      "buy_fees": 24.76,
+      "peak_price": 1204.2,
+      "daily_atr_pct": 3.1979,
+      "dynamic_trail_pct": 7.99,
+      "dynamic_tp_pct": 9.59
+    },
+    "NMDC.NS": {
+      "shares": 64,
+      "avg_price": 77.99,
+      "date": "2026-03-17 05:44",
+      "cost": 4991.36,
+      "buy_fees": 24.85,
+      "peak_price": 85.81,
+      "daily_atr_pct": 3.5947,
+      "dynamic_trail_pct": 8.99,
+      "dynamic_tp_pct": 10.78
+    }
+  },
+  "closed_trades": [],
+  "trade_counter": 8,
+  "auto_log": [
+    {
+      "ts": "2026-03-17 05:44:00",
+      "action": "BUY",
+      "detail": "BOUGHT 14 \u00d7 VEDL.NS @ \u20b9689.80 = \u20b99,657.20 (fees: \u20b926.01)"
+    },
+    {
+      "ts": "2026-03-17 05:44:00",
+      "action": "BUY",
+      "detail": "BOUGHT 9 \u00d7 HINDALCO.NS @ \u20b9931.95 = \u20b98,387.55 (fees: \u20b925.70)"
+    },
+    {
+      "ts": "2026-03-17 05:44:00",
+      "action": "BUY",
+      "detail": "BOUGHT 42 \u00d7 TATASTEEL.NS @ \u20b9191.87 = \u20b98,058.54 (fees: \u20b925.61)"
+    },
+    {
+      "ts": "2026-03-17 05:44:00",
+      "action": "BUY",
+      "detail": "BOUGHT 1 \u00d7 NAVINFLUOR.NS @ \u20b96,278.00 = \u20b96,278.00 (fees: \u20b925.17)"
+    },
+    {
+      "ts": "2026-03-17 05:44:00",
+      "action": "BUY",
+      "detail": "Insufficient cash"
+    },
+    {
+      "ts": "2026-03-17 05:44:00",
+      "action": "BUY",
+      "detail": "BOUGHT 13 \u00d7 SONACOMS.NS @ \u20b9495.75 = \u20b96,444.75 (fees: \u20b925.21)"
+    },
+    {
+      "ts": "2026-03-17 05:44:00",
+      "action": "BUY",
+      "detail": "BOUGHT 12 \u00d7 HINDCOPPER.NS @ \u20b9476.50 = \u20b95,718.00 (fees: \u20b925.03)"
+    },
+    {
+      "ts": "2026-03-17 05:44:00",
+      "action": "BUY",
+      "detail": "BOUGHT 4 \u00d7 JSWSTEEL.NS @ \u20b91,155.80 = \u20b94,623.20 (fees: \u20b924.76)"
+    },
+    {
+      "ts": "2026-03-17 05:44:00",
+      "action": "BUY",
+      "detail": "BOUGHT 64 \u00d7 NMDC.NS @ \u20b977.99 = \u20b94,991.36 (fees: \u20b924.85)"
+    }
+  ],
+  "auto_enabled": true,
+  "last_auto_scan": "2026-03-17 10:56:07",
+  "watchlist": [
+    "VEDL.NS",
+    "HINDALCO.NS",
+    "TATASTEEL.NS",
+    "CHAMBLFERT.NS",
+    "NAVINFLUOR.NS",
+    "BAJAJ-AUTO.NS",
+    "SONACOMS.NS",
+    "HINDCOPPER.NS",
+    "JSWSTEEL.NS",
+    "NMDC.NS",
+    "ASTRAL.NS",
+    "APOLLOHOSP.NS"
+  ],
+  "peak_portfolio_value": 100563.91000000002,
+  "alloc_pct": 0.1
+}
