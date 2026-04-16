@@ -1,0 +1,3 @@
+rank,ticker,score,buy_probability,risk_level,recommendation,technical_strength,sentiment_score,momentum,earnings_growth,volatility_adjustment,close,date
+1,MSFT,0.1056,0.6041,MEDIUM,HOLD,0.0091,0.1161,0.0164,0.4447,0.2031,405.76,2026-03-10
+2,AAPL,0.0534,0.5532,MEDIUM,HOLD,-0.1917,0.5006,-0.3686,0.2267,0.1178,260.83,2026-03-10

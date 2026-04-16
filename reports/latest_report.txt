@@ -1,0 +1,179 @@
+================================================================================
+  DAILY STOCK RECOMMENDATION REPORT
+  Wednesday, March 11, 2026  |  Generated at 17:18:02
+================================================================================
+
+  MARKET OUTLOOK
+  ----------------------------------------
+  BULLISH — Strong upward breadth across the market
+  9/10 stocks predicted UP (90%)  |  Avg P(UP) = 60.9%  |  Avg Risk = 43/100
+
+  Scanned: 10 / 10 tickers  |  Failed: 0  |  Time: 16s
+
+================================================================================
+  TOP 5 STOCKS TO BUY
+================================================================================
+
+  #   Ticker     Close   P(UP)  Confidence    Risk   Risk Grade  E[R] 1d  E[R] 5d
+  ----------------------------------------------------------------------------
+  1   MSFT      405.76  75.2%      50.6%    36.5     MODERATE  +0.476%  +1.903%
+  2   V         399.24  70.9%      51.9%    45.3     ELEVATED  +0.691%  +2.763%
+  3   UNH       399.24  63.8%      61.0%    45.3     ELEVATED  +0.437%  +1.750%
+  4   META      399.24  62.5%      65.4%    45.3     ELEVATED  +0.392%  +1.566%
+  5   TSLA      399.24  60.9%      68.0%    45.3     ELEVATED  +0.331%  +1.323%
+
+================================================================================
+  DETAILED ANALYSIS
+================================================================================
+
+  ────────────────────────────────────────────────────────────────────────
+  #1  MSFT  —  $405.76
+  ────────────────────────────────────────────────────────────────────────
+
+    Prediction:      UP  (P(UP) = 75.2%)
+    Confidence:      50.6%  (Model Agreement: 28.9%)
+    Risk Score:      36.5/100  (MODERATE)
+    Expected Return: +0.4758% (1d)  |  +1.9033% (5d)  |  +119.91% (ann.)
+    Win Rate (60d):  46.7%
+    Volatility:      22.9% (20d realised)  |  Max Drawdown: 21.0% (60d)
+
+    Model Predictions:
+      RandomForest          █████████████░░░░░░░  66.9%
+      XGBoost               █████████████████░░░  87.5%
+      GradientBoosting      ███████████████████░  96.0%
+      LSTM                  ██████████░░░░░░░░░░  50.5%
+
+    Factor Scores:
+      Technical:  +0.0091   |  Sentiment: -0.0616
+      Momentum:   +0.0164   |  Earnings:  +0.4447
+      Volatility: +0.2031
+
+  ────────────────────────────────────────────────────────────────────────
+  #2  V  —  $399.24
+  ────────────────────────────────────────────────────────────────────────
+
+    Prediction:      UP  (P(UP) = 70.9%)
+    Confidence:      51.9%  (Model Agreement: 34.8%)
+    Risk Score:      45.3/100  (ELEVATED)
+    Expected Return: +0.6906% (1d)  |  +2.7625% (5d)  |  +174.03% (ann.)
+    Win Rate (60d):  46.7%
+    Volatility:      28.6% (20d realised)  |  Max Drawdown: 19.9% (60d)
+
+    Model Predictions:
+      RandomForest          ███████████░░░░░░░░░  58.8%
+      XGBoost               ███████████████░░░░░  78.9%
+      GradientBoosting      ██████████████████░░  93.4%
+      LSTM                  ██████████░░░░░░░░░░  52.3%
+
+    Factor Scores:
+      Technical:  +0.1431   |  Sentiment: +0.3101
+      Momentum:   -0.0529   |  Earnings:  +0.2133
+      Volatility: -0.1991
+
+  ────────────────────────────────────────────────────────────────────────
+  #3  UNH  —  $399.24
+  ────────────────────────────────────────────────────────────────────────
+
+    Prediction:      UP  (P(UP) = 63.8%)
+    Confidence:      61.0%  (Model Agreement: 53.0%)
+    Risk Score:      45.3/100  (ELEVATED)
+    Expected Return: +0.4374% (1d)  |  +1.7495% (5d)  |  +110.22% (ann.)
+    Win Rate (60d):  46.7%
+    Volatility:      28.6% (20d realised)  |  Max Drawdown: 19.9% (60d)
+
+    Model Predictions:
+      RandomForest          ███████████░░░░░░░░░  56.0%
+      XGBoost               █████████████░░░░░░░  65.0%
+      GradientBoosting      ████████████████░░░░  82.4%
+      LSTM                  ██████████░░░░░░░░░░  51.8%
+
+    Factor Scores:
+      Technical:  +0.1431   |  Sentiment: +0.0889
+      Momentum:   -0.0529   |  Earnings:  -0.2513
+      Volatility: -0.1991
+
+  ────────────────────────────────────────────────────────────────────────
+  #4  META  —  $399.24
+  ────────────────────────────────────────────────────────────────────────
+
+    Prediction:      UP  (P(UP) = 62.5%)
+    Confidence:      65.4%  (Model Agreement: 61.9%)
+    Risk Score:      45.3/100  (ELEVATED)
+    Expected Return: +0.3915% (1d)  |  +1.5659% (5d)  |  +98.65% (ann.)
+    Win Rate (60d):  46.7%
+    Volatility:      28.6% (20d realised)  |  Max Drawdown: 19.9% (60d)
+
+    Model Predictions:
+      RandomForest          ███████████░░░░░░░░░  57.2%
+      XGBoost               ████████████░░░░░░░░  62.9%
+      GradientBoosting      ███████████████░░░░░  77.7%
+      LSTM                  ██████████░░░░░░░░░░  52.4%
+
+    Factor Scores:
+      Technical:  +0.1431   |  Sentiment: +0.4234
+      Momentum:   -0.0529   |  Earnings:  +0.2300
+      Volatility: -0.1991
+
+  ────────────────────────────────────────────────────────────────────────
+  #5  TSLA  —  $399.24
+  ────────────────────────────────────────────────────────────────────────
+
+    Prediction:      UP  (P(UP) = 60.9%)
+    Confidence:      68.0%  (Model Agreement: 67.0%)
+    Risk Score:      45.3/100  (ELEVATED)
+    Expected Return: +0.3309% (1d)  |  +1.3235% (5d)  |  +83.38% (ann.)
+    Win Rate (60d):  46.7%
+    Volatility:      28.6% (20d realised)  |  Max Drawdown: 19.9% (60d)
+
+    Model Predictions:
+      RandomForest          ██████████░░░░░░░░░░  53.6%
+      XGBoost               █████████████░░░░░░░  65.5%
+      GradientBoosting      ██████████████░░░░░░  72.0%
+      LSTM                  ██████████░░░░░░░░░░  52.3%
+
+    Factor Scores:
+      Technical:  +0.1431   |  Sentiment: -0.0280
+      Momentum:   -0.0529   |  Earnings:  -0.3540
+      Volatility: -0.1991
+
+================================================================================
+  BOTTOM 5 — LEAST LIKELY TO INCREASE (AVOID)
+================================================================================
+
+  Ticker     Close   P(UP)    Risk   Risk Grade  E[R] 1d
+  ----------------------------------------------------
+  AMZN      399.24  44.9%    45.3     ELEVATED  -0.244%
+  AAPL      260.83  55.3%    30.8     MODERATE  +0.040%
+  JPM       399.24  56.5%    45.3     ELEVATED  +0.174%
+  GOOGL     399.24  58.2%    45.3     ELEVATED  +0.234%
+  NVDA      399.24  60.3%    45.3     ELEVATED  +0.312%
+
+================================================================================
+  SUMMARY STATISTICS
+================================================================================
+
+    Market breadth:     9 UP  /  1 DOWN
+    Avg P(UP):          60.9%
+    Avg Confidence:     62.6%
+    Avg Risk Score:     43.0
+    Avg E[R] 1d:        +0.2842%
+    Top-10 Avg P(UP):   66.7%
+    Top-10 Avg E[R] 1d: +0.4652%
+    Top-10 Avg Risk:    43.5
+
+    Risk Distribution:
+      LOW           ░░░░░░░░░░░░░░░░░░░░    0 (0%)
+      MODERATE      ████░░░░░░░░░░░░░░░░    2 (20%)
+      ELEVATED      ████████████████░░░░    8 (80%)
+      HIGH          ░░░░░░░░░░░░░░░░░░░░    0 (0%)
+      VERY HIGH     ░░░░░░░░░░░░░░░░░░░░    0 (0%)
+
+================================================================================
+  DISCLAIMER
+================================================================================
+  This report is generated by an automated AI system for informational
+  purposes only. It does NOT constitute financial advice. Stock markets
+  are inherently risky. Past performance does not guarantee future results.
+  Always do your own research and consult a licensed financial advisor
+  before making investment decisions.
+================================================================================

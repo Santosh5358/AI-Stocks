@@ -1,0 +1,2 @@
+Ticker,OOF_Accuracy,Test_Accuracy,Precision,Recall,F1,AUC,Backtest_Return,Sharpe
+RELIANCE.NS,0.5185,0.4565,0.4444,0.7619,0.5614,0.4495,-6.45,-1.756

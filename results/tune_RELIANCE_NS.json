@@ -1,0 +1,58 @@
+{
+  "xgboost": {
+    "best_score": 0.4793,
+    "best_accuracy": 0.5197,
+    "best_f1": 0.682,
+    "best_overfit_gap": 0.0067,
+    "n_trials": 5,
+    "params": {
+      "n_estimators": 350,
+      "max_depth": 3,
+      "learning_rate": 0.012476394272569451,
+      "subsample": 0.9744427686266666,
+      "colsample_bytree": 0.9793792198447356,
+      "min_child_weight": 25,
+      "gamma": 0.3046137691733707,
+      "reg_alpha": 0.002458603276328005,
+      "reg_lambda": 0.5456725485601477,
+      "scale_pos_weight": 1.1602287406094018,
+      "eval_metric": "logloss",
+      "early_stopping_rounds": 15,
+      "random_state": 42,
+      "n_jobs": 1
+    }
+  },
+  "rf": {
+    "best_score": 0.3844,
+    "best_accuracy": 0.5033,
+    "best_f1": 0.5649,
+    "best_overfit_gap": 0.2147,
+    "n_trials": 5,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 5,
+      "min_samples_leaf": 49,
+      "min_samples_split": 24,
+      "max_features": "sqrt",
+      "class_weight": null,
+      "random_state": 44,
+      "n_jobs": 1
+    }
+  },
+  "lstm": {
+    "best_score": 0.4483,
+    "best_accuracy": 0.5229,
+    "best_f1": 0.6236,
+    "best_overfit_gap": 0.0513,
+    "n_trials": 5,
+    "params": {
+      "hidden_dim": 128,
+      "num_layers": 3,
+      "dropout": 0.4579309401710595,
+      "lr": 0.0015696396388661157,
+      "seq_len": 30,
+      "batch_size": 64,
+      "epochs": 20
+    }
+  }
+}

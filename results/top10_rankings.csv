@@ -1,0 +1,4 @@
+rank,ticker,final_score,buy_probability,sentiment_score,technical_strength,momentum,volatility_risk,recommendation,confidence,close,date
+1,RELIANCE.NS,0.4251,0.5078,0.5754,0.443,0.4006,0.8671,HOLD,LOW,1392.2,2026-03-12
+2,INFY.NS,0.3668,0.6094,0.5,0.3096,0.1965,0.8346,HOLD,MEDIUM,1265.8,2026-03-12
+3,TCS.NS,0.3262,0.5496,0.5,0.2115,0.0969,0.8605,SELL,MEDIUM,2442.4,2026-03-12

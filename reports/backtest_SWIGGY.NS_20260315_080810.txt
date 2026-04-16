@@ -1,0 +1,77 @@
+================================================================================
+  BACKTEST REPORT
+  Sunday, March 15, 2026  08:08:10
+  Ticker: SWIGGY.NS  |  Period: 2024-10-14 to 2026-03-15
+================================================================================
+
+  STRATEGY PARAMETERS
+  --------------------------------------------------
+     Buy threshold:     P(UP) > 0.65
+     Sell threshold:    P(UP) < 0.35
+     Initial capital:   $100,000
+     Commission:        0.10%
+     Retrain interval:  Every 45 trading days
+     Min training size: 180 days
+
+  PERFORMANCE SUMMARY
+  --------------------------------------------------
+     Total Return:              -2.70%
+     Annualised Return:         -8.07%
+     Sharpe Ratio:             -0.049
+     Max Drawdown:             -13.44%
+     Max DD Duration:               3 days
+     Final Portfolio:      $   97,298.35
+
+  TRADE STATISTICS
+  --------------------------------------------------
+     Total Trades:                  4
+     Win Rate:                  50.00%
+     Wins / Losses:            2 / 2    
+     Avg Trade Return:          -0.29%
+     Avg Win:                   +4.56%
+     Avg Loss:                  -5.15%
+     Profit Factor:             0.796
+     Best Trade:                +8.96%
+     Worst Trade:               -8.21%
+
+  HOLDING PERIODS
+  --------------------------------------------------
+     Average:                    12.2 days
+     Longest:                      15 days
+     Shortest:                     11 days
+
+  STREAKS
+  --------------------------------------------------
+     Max Win Streak:                2
+     Max Loss Streak:               2
+
+  SIGNAL QUALITY
+  --------------------------------------------------
+     Signal Accuracy:           71.43%
+     Actionable Signals:            7
+
+  BENCHMARK COMPARISON
+  --------------------------------------------------
+     Strategy Return:           -2.70%
+     Buy & Hold Return:        -31.17%
+     Alpha (vs B&H):           +28.47%
+
+  Backtest period: 82 trading days (0.33 years)
+
+  TRADE LOG (showing first 20 and last 10)
+  --------------------------------------------------
+        #    Entry Date     Entry     Exit Date      Exit      P&L%   Days
+     ----------------------------------------------------------------------
+        1    2025-11-06  $ 403.95    2025-11-24  $ 404.60    +0.16%     12 W
+        2    2025-11-28  $ 378.30    2025-12-19  $ 412.20    +8.96%     15 W
+        3    2026-01-12  $ 349.60    2026-02-11  $ 342.30    -2.09%     11 L
+        4    2026-02-25  $ 307.40    2026-03-13  $ 282.15    -8.21%     11 L
+
+  MONTHLY RETURNS
+  --------------------------------------------------
+       Year     Jan     Feb     Mar     Apr     May     Jun     Jul     Aug     Sep     Oct     Nov     Dec    Total
+     ---------------------------------------------------------------------------------------------------
+       2025      --       --       --       --       --       --       --       --       --     +0.0%    -0.1%    +8.9%    +8.8%
+       2026    -0.8%    -3.4%    -6.5%      --       --       --       --       --       --       --       --       --    -10.7%
+
+================================================================================
